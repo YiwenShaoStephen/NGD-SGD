@@ -1,3 +1,5 @@
+
+
 # NGD-SGD
 A Pytorch Implementation of [Natural Gradient Descent](https://arxiv.org/abs/1410.7455)
 
@@ -5,7 +7,7 @@ A Pytorch Implementation of [Natural Gradient Descent](https://arxiv.org/abs/141
 Install [PyTorch 1.1.0](https://pytorch.org/get-started/locally/) with Tensorboard support
 ```bash
 pip install tb-nightly
-pip install future
+pip install future torchvision
 ```
 ## Run
 go to ```examples/image_classification/``` and run ```./run_ngd_wrn.sh```
